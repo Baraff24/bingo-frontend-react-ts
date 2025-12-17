@@ -13,7 +13,7 @@ const Header: React.FC = () => {
           className="flex items-center mb-4 md:mb-0"
         >
           <img
-            src="https://aup.it/images/Loghi/logo150x150.png"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBz2YimHu8sExKvwe959oHgg05mrwu6s3LLw&s"
             width={50}
             height={50}
             alt="Logo AUP"
