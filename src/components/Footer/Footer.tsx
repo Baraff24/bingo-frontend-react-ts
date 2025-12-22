@@ -7,7 +7,8 @@ const Footer: React.FC = () => {
       <div className="container mx-auto px-4 flex flex-col sm:flex-row justify-between items-center">
         {/* Testo del copyright */}
         <p className="text-gray-600 text-center sm:text-left mb-4 sm:mb-0">
-          &copy; 2024 AUP. All rights reserved.
+          Copyright © 2025 GDG Lecce All Rights Reserved.
+          Made with <i className="las la-heart"/> by <a href="https://raffaelegrieco.it" target="_blank" aria-label="developer website">Raffaele Grieco</a>
         </p>
 
         {/* Social Links */}
