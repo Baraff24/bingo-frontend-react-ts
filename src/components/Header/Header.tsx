@@ -7,13 +7,13 @@ const Header: React.FC = () => {
       <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
         {/* Logo and Name */}
         <a
-          href="https://aup.it/"
+          href="https://gdglecce.it/"
           target="_blank"
           rel="noreferrer"
           className="flex items-center mb-4 md:mb-0"
         >
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBz2YimHu8sExKvwe959oHgg05mrwu6s3LLw&s"
+            src="https://media.licdn.com/dms/image/v2/D4D0BAQHaEngJTUkAkA/company-logo_200_200/company-logo_200_200/0/1715794512434?e=2147483647&v=beta&t=tqVty4j0O4CTt5j5Yh4NJpkDZg86QFqHDczf1x1gqWA"
             width={50}
             height={50}
             alt="Logo AUP"
