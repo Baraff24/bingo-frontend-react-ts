@@ -8,7 +8,7 @@ const Footer: React.FC = () => {
         {/* Testo del copyright */}
         <p className="text-gray-600 text-center sm:text-left mb-4 sm:mb-0">
           Copyright © 2025 GDG Lecce All Rights Reserved.
-          Made with <i className="las la-heart"/> by <a href="https://raffaelegrieco.it" target="_blank" aria-label="developer website">Raffaele Grieco</a>
+          Made with ❤️ by <a href="https://raffaelegrieco.it" target="_blank" aria-label="developer website">Raffaele Grieco</a>
         </p>
 
         {/* Social Links */}
