@@ -19,7 +19,7 @@ const Header: React.FC = () => {
             alt="Logo AUP"
             className="h-12 w-12 mr-3"
           />
-          <span className="text-xl font-semibold text-gray-800">AUP</span>
+          <span className="text-xl font-semibold text-gray-800">GDG LECCE</span>
         </a>
 
         {/* Social Links */}
