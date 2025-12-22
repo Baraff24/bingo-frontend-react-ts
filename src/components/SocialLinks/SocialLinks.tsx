@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaInstagram, FaFacebookF } from 'react-icons/fa';
+import { FaInstagram } from 'react-icons/fa';
 
 // Define the SocialLink interface
 interface SocialLink {
@@ -11,14 +11,9 @@ interface SocialLink {
 // Array of social links
 const socialLinks: SocialLink[] = [
     {
-        href: 'https://www.instagram.com/aup.poliba/',
+        href: 'https://www.instagram.com/gdg_lecce/',
         icon: <FaInstagram />,
         label: 'Instagram',
-    },
-    {
-        href: 'https://www.facebook.com/associazioneulissepolitecnico',
-        icon: <FaFacebookF />,
-        label: 'Facebook',
     },
 ];
 
