@@ -1,4 +1,4 @@
-export const API_URL = "https://tombola-backend.aup.it/api/v1";
+export const API_URL = "https://api.tombola.gdglecce.it/api/v1";
 
 export const API_APP_URL = API_URL + "/bingo";
 
